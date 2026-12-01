@@ -3,5 +3,5 @@
 # beyond what the main app already provides; it is not a standalone install.
 # No standalone FastAPI app anymore (see config.py header) — just the RQ
 # worker + httpx (used transitively via core/discussions_engine_client.py).
-httpx==0.28.1
+httpx==0.29.0
 rq==2.7.0
